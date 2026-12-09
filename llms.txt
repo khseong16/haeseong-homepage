@@ -36,6 +36,7 @@
 ## 세금 Q&A
 
 - [세금 Q&A 목록](https://taxhaeseong.com/qa/): 자주 받는 세금 질문을 법령 원문 기준으로 정리했습니다.
+- [카페나 음식점을 열 때 간이과세자와 일반과세자 중 무엇으로 시작하나요?](https://taxhaeseong.com/qa/cafe-restaurant-simplified-vs-general.html): 카페·음식점 개업 때 간이과세와 일반과세를 고르는 기준(1억400만원, 4,800만원), 영수증 발급, 개업 초 인테리어 매입세액 환급 차이를 정리했습니다.
 - [법인 임원도 4대보험에 가입해야 하나요?](https://taxhaeseong.com/qa/executive-social-insurance.html): 법인 임원의 국민연금, 건강보험, 고용보험, 산재보험 가입 기준을 법령과 고용노동부 해석으로 정리했습니다.
 - [가족에게 돈을 빌릴 때 차용증만 쓰면 증여세가 없나요?](https://taxhaeseong.com/qa/family-loan-gift-tax.html): 가족 간 차용이 인정되는 조건과 금전 무상대출 이익의 증여세 기준(적정이자율 연 4.6%, 1천만원)을 정리했습니다.
 - [월세를 받는 부모님, 자녀 건강보험 피부양자에서 빠지나요?](https://taxhaeseong.com/qa/rental-income-dependent.html): 주택임대소득이 건강보험 피부양자 소득요건에 반영되는 기준과 분리과세 시 사업소득금액 계산을 정리했습니다.
