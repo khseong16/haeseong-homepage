@@ -183,11 +183,14 @@ a.svc{display:block}
 {
   "@context": "https://schema.org",
   "@type": "AccountingService",
+  "@id": "https://taxhaeseong.com/#org",
   "name": "세무회계 해성",
   "url": "https://taxhaeseong.com/",
+  "description": "부산 수영구 광안동 세무사 사무소. 대표세무사 성기훈이 직접 상담합니다. 신규 개업과 사업자등록, 기장대리, 부가세·종합소득세·법인세 신고, 직원 4대보험, 양도·상속·증여 상담, 경정청구, 세무조사 대응.",
   "telephone": "+82-10-5012-8885",
   "email": "khseong@taxhaeseong.com",
   "image": "https://taxhaeseong.com/img/og2.jpg",
+  "logo": "https://taxhaeseong.com/img/logo.svg",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "광서로10번길 24, 2층 203호",
@@ -195,7 +198,77 @@ a.svc{display:block}
     "addressRegion": "부산",
     "addressCountry": "KR"
   },
-  "founder": { "@type": "Person", "name": "성기훈", "jobTitle": "대표세무사" }
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "부산광역시"
+    },
+    {
+      "@type": "City",
+      "name": "경상남도 거제시"
+    }
+  ],
+  "knowsAbout": [
+    "신규 개업",
+    "사업자등록",
+    "기장대리",
+    "부가가치세",
+    "종합소득세",
+    "법인세",
+    "원천세",
+    "4대보험",
+    "양도소득세",
+    "상속세",
+    "증여세",
+    "가족법인",
+    "경정청구",
+    "세무조사"
+  ],
+  "hasMap": [
+    "https://map.naver.com/p/entry/place/2093069174",
+    "https://place.map.kakao.com/1428548509"
+  ],
+  "sameAs": [
+    "https://pf.kakao.com/_lteKX",
+    "https://blog.naver.com/taxhaeseong",
+    "https://www.threads.com/@taxhaeseong",
+    "https://www.instagram.com/taxhaeseong/",
+    "https://map.naver.com/p/entry/place/2093069174",
+    "https://place.map.kakao.com/1428548509"
+  ],
+  "founder": {
+    "@type": "Person",
+    "@id": "https://taxhaeseong.com/#founder",
+    "name": "성기훈",
+    "jobTitle": "대표세무사",
+    "worksFor": {
+      "@id": "https://taxhaeseong.com/#org"
+    },
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "국가자격",
+      "name": "세무사"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "서강대학교"
+      },
+      {
+        "@type": "HighSchool",
+        "name": "해성고등학교"
+      }
+    ],
+    "description": "제27기 소방간부후보생 출신(소방위, 서울 구로소방서 근무), 행정안전부장관상 수상. 서울 세무회계사무소 세무사, 서울 세무법인 팀장 세무사를 거쳐 부산 수영구에서 세무회계 해성을 운영합니다. 거제신문 세무칼럼을 기고합니다.",
+    "sameAs": [
+      "https://blog.naver.com/taxhaeseong",
+      "https://www.threads.com/@taxhaeseong",
+      "https://www.instagram.com/taxhaeseong/"
+    ]
+  },
+  "employee": {
+    "@id": "https://taxhaeseong.com/#founder"
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -343,8 +416,9 @@ a.svc{display:block}
         <li>서강대학교 졸업</li>
         <li>제27기 소방간부후보생 <span class="tag">소방위 임용 · 서울 구로소방서 근무</span></li>
         <li>행정안전부장관상 수상</li>
-        <li>서울 세무회계사무소·세무법인 근무</li>
-        <li>세무회계 해성 대표세무사 <span class="tag">부산 수영구</span></li>
+        <li>서울 세무회계사무소 세무사</li>
+        <li>서울 세무법인 팀장 세무사</li>
+        <li>세무회계 해성 대표세무사 <span class="tag">부산 수영구 · 상담은 대표세무사가 직접</span></li>
       </ul>
       <div class="tl-title" style="margin-top:36px"><span class="dia"></span>글 · 기고</div>
       <div class="map-links">
