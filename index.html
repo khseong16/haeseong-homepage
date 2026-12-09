@@ -198,6 +198,14 @@ a.svc{display:block}
     "addressRegion": "부산",
     "addressCountry": "KR"
   },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  ],
   "areaServed": [
     {
       "@type": "City",
@@ -289,15 +297,15 @@ a.svc{display:block}
       "name": "이미 낸 세금도 돌려받을 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "법정신고기한까지 신고한 세금은 법정신고기한이 지난 후 5년 이내에 경정청구를 할 수 있습니다(국세기본법 제45조의2). 공제·감면을 빠뜨렸거나 세금을 더 많이 계산해 신고한 경우가 대상입니다. 돌려받을 수 있는지는 신고서와 증빙을 법령·판례와 대조해 판단하며, 결과는 세무서의 결정에 따릅니다."
+        "text": "기한까지 신고했거나 기한 후 신고를 한 세금은 법정신고기한이 지난 후 5년 이내에 경정청구를 할 수 있습니다(국세기본법 제45조의2). 공제·감면을 빠뜨렸거나 세금을 더 많이 계산해 신고한 경우가 대상입니다. 돌려받을 수 있는지는 신고서와 증빙을 법령·판례와 대조해 판단하며, 결과는 세무서의 결정에 따릅니다."
       }
     },
     {
       "@type": "Question",
-      "name": "가족법인은 어떤 경우에 검토하나요?",
+      "name": "개업 전에는 언제 상담하면 좋나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "부동산 임대처럼 계속 수익이 나는 자산을 가족 단위로 운영하거나, 자녀에게 자산을 단계적으로 넘기려는 경우에 검토합니다. 다만 법인을 만들면 설립·유지 비용과 장부·신고 의무가 생기고, 지분 구조에 따라 주주에게 증여세 문제가 생길 수 있어 개인으로 유지할 때와 비교한 뒤 결정합니다."
+        "text": "상가 임대차계약 전이 좋습니다. 간이과세를 받을 수 있는 업종·지역인지, 개인과 법인 중 무엇으로 시작할지를 미리 정할 수 있습니다. 사업자등록 전에 쓴 인테리어 비용도 그 과세기간이 끝난 후 20일 안에 등록을 신청하면 매입세액을 공제받을 수 있어, 공사 계약 단계부터 세금계산서를 챙기는 것이 좋습니다."
       }
     },
     {
@@ -337,7 +345,7 @@ a.svc{display:block}
       "name": "부산 외 지역에서도 의뢰할 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "의뢰하실 수 있습니다. 자료는 이메일과 카카오톡으로 주고받고, 필요하면 방문 일정을 따로 정합니다."
+        "text": "의뢰하실 수 있습니다. 자료는 이메일과 카카오톡으로 주고받고, 필요한 경우 일정을 맞춰 출장 상담도 할 수 있습니다."
       }
     }
   ]
@@ -390,7 +398,7 @@ a.svc{display:block}
       <div class="svc"><h3><span class="dia"></span>법인세 신고 · 세무조정</h3><p>결산부터 세무조정, 법인세 신고까지 법인 운영에 필요한 세무 업무를 수행합니다.</p></div>
       <a class="svc" href="services/transfer-inheritance-gift.html"><h3><span class="dia"></span>양도 · 상속 · 증여 설계</h3><p>양도 시기와 명의, 증여 순서, 상속 준비를 세금이 확정되기 전에 설계합니다.</p><span class="svc-more">자세히 보기 →</span></a>
       <a class="svc" href="services/family-corporation.html"><h3><span class="dia"></span>가족법인 설립 · 운영</h3><p>가족법인이 맞는지 판단부터 지분 구조, 설립, 설립 후 운영과 배당·급여 설계까지 담당합니다.</p><span class="svc-more">자세히 보기 →</span></a>
-      <a class="svc" href="services/refund-appeal.html"><h3><span class="dia"></span>경정청구 · 불복</h3><p>이미 낸 세금을 다시 검토해 돌려받고, 부당한 과세는 이의신청·심판청구로 다툽니다. 이전에 신고한 건도 다시 검토합니다.</p><span class="svc-more">자세히 보기 →</span></a>
+      <a class="svc" href="services/refund-appeal.html"><h3><span class="dia"></span>경정청구 · 불복</h3><p>이미 낸 세금을 다시 검토해 더 낸 세금이 있으면 경정청구를 하고, 부당한 과세는 이의신청·심판청구로 다툽니다. 이전에 신고한 건도 다시 검토합니다.</p><span class="svc-more">자세히 보기 →</span></a>
       <a class="svc" href="services/tax-audit.html"><h3><span class="dia"></span>세무조사 · 소명 대응</h3><p>세무서 안내문과 소명 요구에 대응하고 조사에 입회합니다.</p><span class="svc-more">자세히 보기 →</span></a>
     </div>
   </div>
@@ -407,8 +415,8 @@ a.svc{display:block}
       <h2 class="serif" style="margin-bottom:24px">대표 세무사 소개</h2>
       <div class="greeting">
         <p>안녕하세요, 세무회계 해성 대표세무사 성기훈입니다.</p>
-        <p>세금은 신고서를 쓸 때가 아니라 거래를 결정할 때 정해집니다. 그래서 신고보다 설계를 먼저 봅니다. 가족법인을 만들지 말지, 언제 양도하고 누구에게 증여할지를 세금이 확정되기 전에 함께 정합니다.</p>
-        <p>이미 낸 세금도 다시 봅니다. 법령과 판례를 대조해 더 낸 세금은 경정청구로 돌려받고, 부당한 과세는 불복으로 다툽니다.</p>
+        <p>세금은 신고서를 쓸 때가 아니라 거래를 결정할 때 정해집니다. 그래서 신고보다 설계를 먼저 봅니다. 개인으로 시작할지 법인으로 시작할지, 간이과세로 갈지, 언제 양도하고 누구에게 증여할지를 세금이 확정되기 전에 함께 정합니다.</p>
+        <p>이미 낸 세금도 다시 봅니다. 법령과 판례를 대조해 더 낸 세금이 있으면 경정청구를 하고, 부당한 과세는 불복으로 다툽니다.</p>
       </div>
       <div class="tl-title"><span class="dia"></span>약력</div>
       <ul class="timeline">
@@ -422,7 +430,7 @@ a.svc{display:block}
       </ul>
       <div class="tl-title" style="margin-top:36px"><span class="dia"></span>글 · 기고</div>
       <div class="map-links">
-        <a href="https://blog.naver.com/taxhaeseong" target="_blank" rel="noopener">네이버 블로그 — 세금 이야기</a>
+        <a href="https://blog.naver.com/taxhaeseong" target="_blank" rel="noopener">네이버 블로그 · 세금 이야기</a>
         <a href="https://www.geojenews.co.kr/news/articleView.html?idxno=96490" target="_blank" rel="noopener">거제신문 세무칼럼 기고 보기</a>
       </div>
     </div>
@@ -437,13 +445,13 @@ a.svc{display:block}
     </div>
     <div class="faq-list">
         <details class="faq-item" open><summary><h3><span class="q">01</span>상담은 어떻게 신청하나요?</h3><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>전화(010-5012-8885), 카카오톡 채널, 이메일(khseong@taxhaeseong.com)로 신청하실 수 있습니다. 방문 상담은 예약제로 운영합니다. 가족법인·양도·증여·상속 설계와 경정청구는 자료 검토 후 유료 상담으로 진행하며, 수임으로 이어지면 상담료는 받지 않습니다.</p></div></details>
-        <details class="faq-item"><summary><h3><span class="q">02</span>이미 낸 세금도 돌려받을 수 있나요?</h3><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>법정신고기한까지 신고한 세금은 법정신고기한이 지난 후 5년 이내에 경정청구를 할 수 있습니다(국세기본법 제45조의2). 공제·감면을 빠뜨렸거나 세금을 더 많이 계산해 신고한 경우가 대상입니다. 돌려받을 수 있는지는 신고서와 증빙을 법령·판례와 대조해 판단하며, 결과는 세무서의 결정에 따릅니다.</p></div></details>
-        <details class="faq-item"><summary><h3><span class="q">03</span>가족법인은 어떤 경우에 검토하나요?</h3><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>부동산 임대처럼 계속 수익이 나는 자산을 가족 단위로 운영하거나, 자녀에게 자산을 단계적으로 넘기려는 경우에 검토합니다. 다만 법인을 만들면 설립·유지 비용과 장부·신고 의무가 생기고, 지분 구조에 따라 주주에게 증여세 문제가 생길 수 있어 개인으로 유지할 때와 비교한 뒤 결정합니다.</p></div></details>
+        <details class="faq-item"><summary><h3><span class="q">02</span>이미 낸 세금도 돌려받을 수 있나요?</h3><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>기한까지 신고했거나 기한 후 신고를 한 세금은 법정신고기한이 지난 후 5년 이내에 경정청구를 할 수 있습니다(국세기본법 제45조의2). 공제·감면을 빠뜨렸거나 세금을 더 많이 계산해 신고한 경우가 대상입니다. 돌려받을 수 있는지는 신고서와 증빙을 법령·판례와 대조해 판단하며, 결과는 세무서의 결정에 따릅니다.</p></div></details>
+        <details class="faq-item"><summary><h3><span class="q">03</span>개업 전에는 언제 상담하면 좋나요?</h3><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>상가 임대차계약 전이 좋습니다. 간이과세를 받을 수 있는 업종·지역인지, 개인과 법인 중 무엇으로 시작할지를 미리 정할 수 있습니다. 사업자등록 전에 쓴 인테리어 비용도 그 과세기간이 끝난 후 20일 안에 등록을 신청하면 매입세액을 공제받을 수 있어, 공사 계약 단계부터 세금계산서를 챙기는 것이 좋습니다.</p></div></details>
         <details class="faq-item"><summary><h3><span class="q">04</span>부동산을 팔기 전에 언제 상담하는 게 좋나요?</h3><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>매매계약 전이 좋습니다. 양도소득세는 보유 주택 수, 보유·거주 기간, 명의, 양도 시기에 따라 달라지는데, 계약 후에는 바꿀 수 있는 것이 적습니다. 부동산을 판 뒤에는 원칙적으로 양도일이 속하는 달의 말일부터 2개월 이내에 양도소득세 예정신고를 해야 합니다(소득세법 제105조).</p></div></details>
         <details class="faq-item"><summary><h3><span class="q">05</span>세무조사 통지를 받았을 때는 어떻게 하나요?</h3><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>통지서에 적힌 조사 대상 세목, 조사 기간, 조사 사유부터 확인하고, 자료를 제출하기 전에 상담받으시는 것이 좋습니다. 세무조사는 원칙적으로 조사 시작 20일 전에 통지되며(국세기본법 제81조의7), 납세자는 세무사를 조사에 참여시킬 수 있습니다(같은 법 제81조의5).</p></div></details>
         <details class="faq-item"><summary><h3><span class="q">06</span>세무서 고지서를 받았는데 동의할 수 없으면 어떻게 하나요?</h3><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>이의신청, 심사청구, 심판청구로 다툴 수 있습니다. 처분이 있음을 안 날(통지를 받은 경우 그 받은 날)부터 90일 이내에 제기해야 하므로(국세기본법 제61조·제66조·제68조), 고지서를 받으면 바로 검토하는 것이 좋습니다.</p></div></details>
         <details class="faq-item"><summary><h3><span class="q">07</span>기장을 맡기면 무엇을 해주나요?</h3><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>장부 작성과 증빙 관리, 부가가치세·종합소득세·원천세 신고를 맡습니다. 법인은 결산과 세무조정, 법인세 신고까지 진행합니다. 신고 후에는 납부할 세액과 납부서를 안내합니다.</p></div></details>
-        <details class="faq-item"><summary><h3><span class="q">08</span>부산 외 지역에서도 의뢰할 수 있나요?</h3><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>의뢰하실 수 있습니다. 자료는 이메일과 카카오톡으로 주고받고, 필요하면 방문 일정을 따로 정합니다.</p></div></details>
+        <details class="faq-item"><summary><h3><span class="q">08</span>부산 외 지역에서도 의뢰할 수 있나요?</h3><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>의뢰하실 수 있습니다. 자료는 이메일과 카카오톡으로 주고받고, 필요한 경우 일정을 맞춰 출장 상담도 할 수 있습니다.</p></div></details>
     </div>
     <p style="margin-top:18px"><a class="svc-more" href="qa/">세금 Q&amp;A 더 보기 →</a></p>
   </div>
@@ -462,9 +470,7 @@ a.svc{display:block}
         <div class="c-item"><span class="k">전화</span><span class="v"><a class="big-tel" href="tel:01050128885">010-5012-8885</a></span></div>
         <div class="c-item"><span class="k">카카오톡</span><span class="v"><a href="https://pf.kakao.com/_lteKX/chat" target="_blank" rel="noopener">채널에서 1:1 상담하기</a></span></div>
         <div class="c-item"><span class="k">이메일</span><span class="v"><a href="mailto:khseong@taxhaeseong.com">khseong@taxhaeseong.com</a></span></div>
-        <!-- 업무시간이 정해지면 아래 주석을 해제하고 시간 입력
-        <div class="c-item"><span class="k">업무시간</span><span class="v">평일 00:00 – 00:00</span></div>
-        -->
+        <div class="c-item"><span class="k">업무시간</span><span class="v">월~금 09:00 ~ 18:00</span></div>
       </div>
       <div class="card">
         <h3><span class="dia"></span>오시는 길</h3>
