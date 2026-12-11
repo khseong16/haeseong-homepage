@@ -60,6 +60,7 @@ h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.45;color:var(--navy);font-we
 h1 em{font-style:normal;box-shadow:inset 0 -0.45em 0 rgba(61,81,166,.16)}
 .hero-sub{color:var(--muted);font-size:1.05rem;margin-bottom:34px;max-width:32em}
 .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+@media(min-width:401px){.cta-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:460px}.cta-row .btn{min-width:0}}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:8px;font-weight:700;font-size:1rem}
 .btn-main{background:var(--blue);color:#fff}
 .btn-main:hover{background:var(--navy)}
